@@ -6,7 +6,7 @@ summary:    Back in August 2021, we started Stomio. After a year, I would like t
 categories: Personal, Stomio
 ---
 
-Back in August 2021, we started Stomio. After a year, I would like to tell you about how we achieved our first success: building our initial team.
+Back in August 2021, we started [Stomio](https://stomio.io). After a year, I would like to tell you about how we achieved our first success: building our initial team.
 
 We did not have defined a hiring process. So, we based our process on having good references from people we trusted, common sense, empathy, and [our values](https://stomio.io/about-us) defined before we start hiring. From the personal side, I had helped hire teammates in other companies, but it is not the same when you build your own team, it is like choosing your own family. **You will have to trust your judgment**.
 

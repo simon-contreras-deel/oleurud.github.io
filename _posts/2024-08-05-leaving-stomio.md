@@ -6,7 +6,7 @@ summary:    After five years of adventure, last week was officially my final one
 categories: Personal, Stomio
 ---
 
-This past Friday was my last official day as an employee at Stomio, and today, I am starting a new journey with a different company.
+This past Friday was my last official day as an employee at [Stomio](https://stomio.io), and today, I am starting a new journey with a different company.
 
 In 2021, I co-founded Stomio with Ibra and Ayham after two years of creating the first version during our after-work hours. We wanted to create something impactful with a great company culture, and I am proud to say that we made it. 
 

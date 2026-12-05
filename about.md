@@ -7,7 +7,7 @@ tags: about
 
 Hi, I’m Simon Martin, a backend engineer and Tech Lead based in Cantabria, Spain. I’ve been building software since 2009, from first versions of products to systems that serve millions of requests a day.
 
-Today I’m a Tech Lead at [Deel](https://www.deel.com), working on US payroll and taxes. Before that I co-founded Stomio, worked on the core APIs at [CARTO](https://carto.com), and spent time in several startups, helping them (sometimes 🙂) go from 0 to 1.
+Today I’m a Tech Lead at [Deel](https://www.deel.com), working on US payroll and taxes. Before that I co-founded [Stomio](https://stomio.io), worked on the core APIs at [CARTO](https://carto.com), and spent time in several startups, helping them (sometimes 🙂) go from 0 to 1.
 
 What I enjoy most is taking a messy problem and turning it into something that works in production. Three kinds of problems in particular:
 

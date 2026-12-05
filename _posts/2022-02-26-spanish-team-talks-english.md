@@ -6,7 +6,7 @@ summary:    In Stomio, everyone talks in English, even in a meeting between 2 Sp
 categories: Personal, Stomio, English
 ---
 
-In the beginning, my teammate Ibra told me he thought we should talk in English all the time. Even more, all the company should do it and they will be happy with that. Take into account, in Stomio most of the team is Spanish.
+In the beginning, my teammate Ibra told me he thought we should talk in English all the time. Even more, all the company should do it and they will be happy with that. Take into account, in [Stomio](https://stomio.io) most of the team is Spanish.
 
 To be honest, as usual, I was not sure about it. That sounded weird to me and could be understood as us pretending to be cool. In fact, when I explain that to some friend, someone used to tell me that, or at least, I can see it in their faces they are thinking it :)
 
