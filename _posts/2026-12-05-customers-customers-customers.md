@@ -14,9 +14,9 @@ The problem is that a product is not a business. Converting a product into a bus
 
 ### Engineers, engineers, engineers
 
-You probably remember Steve Ballmer, the former Microsoft CEO, jumping on stage and shouting "developers, developers, developers!". In many startups, I feel we do the same with engineers. Engineers, engineers, engineers. Hire more engineers, build more features, and the customers will come.
+You probably remember Steve Ballmer, the former Microsoft CEO, jumping on stage and shouting "developers, developers, developers!". As tech builders, we tend to think the same way about ourselves. Engineers, engineers, engineers. We build the product and somebody else will sell it. Or even better, the product will sell itself.
 
-They won't. Engineering and product are important, of course. I'm an engineer, I would not say otherwise :) But they alone make nothing. Somebody has to find the people with the problem, talk with them, convince them and sell them the product. That's sales and marketing, and they are as important as the product from day one. Not later, when the product is "ready". The product is never ready.
+It won't. Engineering and product are important, of course. I'm an engineer, I would not say otherwise :) But they alone make nothing. Somebody has to find the people with the problem, talk with them, convince them and sell them the product. And at the beginning, that somebody is you. You don't need to hire a salesperson or a marketing expert for that. **You are the person.** Talking with users, understanding their problems and asking them to pay is part of the job of a builder, from day one. Not later, when the product is "ready". The product is never ready.
 
 ### How to do it
 
