@@ -21,14 +21,4 @@
   <div class="pagination-meta">Page {{ paginator.page }} of {{ paginator.total_pages }}</div>
 </div>
 
-{% if paginator.page == paginator.total_pages %}
-  <div class="clearfix mb1 mt4">
-    <a class="button button-blue button-big" href="/old_blog">Continue reading old blog posts &raquo;</a>
-  </div>
-{% endif %}
-
-{% else %}
-<div class="clearfix mb1 mt4">
-  <a class="button button-blue button-big" href="/old_blog">Old blog posts &raquo;</a>
-</div>
 {% endif %}
