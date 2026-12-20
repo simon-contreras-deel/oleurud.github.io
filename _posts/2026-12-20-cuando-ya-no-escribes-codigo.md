@@ -1,14 +1,16 @@
 ---
 layout:     post
-title:      Cuando ya no escribes código, el producto importa aún más
+title:      La crisis de los software developers en 2026
 date:       2026-12-20 00:00
-summary:    Más de 2.000 agentes lanzados en una semana. Ya no escribo código, gestiono agentes. Cómo hemos llegado hasta aquí y por qué el producto, que siempre fue lo importante, ahora importa más que nunca.
+summary:    Más de 2.000 agentes en una semana. Ya no escribo código, y no soy el único al que eso le está generando una crisis. Por qué pasa y cuál creo que es la salida: el producto.
 categories: Personal, Desarrollo
 ---
 
 Esta semana le pedí a Claude algunos datos sobre mis últimos días de trabajo. El resultado: **más de 2.000 agentes lanzados, decenas de miles de euros gastados en tokens y decenas de PRs**. En una semana.
 
 Lo primero que pensé fue "wow". Lo segundo, ¿cómo hemos llegado hasta aquí? Y lo más importante: ¿tiene sentido?
+
+Y no soy el único que se lo pregunta. Creo que 2026 está siendo el año en que muchos developers hemos entrado en crisis.
 
 ### Antes de la AI
 
@@ -32,7 +34,7 @@ Y no es algo solo de Deel. En Sanity lo resumen en el título de un post: [We do
 
 ¿Y el owner? Pues... **ya no lo soy**. Al menos, no como antes. Firmo la PR, pero no la he escrito. La he dirigido. Y estoy seguro de que este va a ser el gran tema de conversación en Twitter durante los próximos meses. Y el de mi próximo post.
 
-### El precio
+### La crisis
 
 He llegado hasta aquí porque es lo que se me pide. Y lo entiendo: la productividad es incomparable, y si no lo haces tú, lo hará otro. Pero ha sido poco a poco, y no sin bastante frustración por el camino:
 
