@@ -6,6 +6,8 @@ summary:    "Más de 2.000 agentes en una semana. Ya no escribo código, y no so
 categories: Personal, Desarrollo
 ---
 
+*[English version](/the-software-developer-crisis-of-2026)*
+
 Esta semana le pedí a Claude algunos datos sobre mis últimos días de trabajo. El resultado: **más de 2.000 agentes lanzados, decenas de miles de euros gastados en tokens y decenas de PRs**. En una semana.
 
 Lo primero que pensé fue "wow". Lo segundo, ¿cómo hemos llegado hasta aquí? Y lo más importante: ¿tiene sentido?
