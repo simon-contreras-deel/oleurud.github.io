@@ -2,7 +2,7 @@
 layout:     post
 title:      La crisis de los software developers en 2026
 date:       2026-12-20 00:00
-summary:    Más de 2.000 agentes en una semana. Ya no escribo código, y no soy el único al que eso le está generando una crisis. Por qué pasa y cuál creo que es la salida: el producto.
+summary:    "Más de 2.000 agentes en una semana. Ya no escribo código, y no soy el único al que eso le está generando una crisis. Por qué pasa y cuál creo que es la salida: el producto."
 categories: Personal, Desarrollo
 ---
 
