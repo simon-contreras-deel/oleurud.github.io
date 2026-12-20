@@ -6,8 +6,6 @@ summary:    "More than 2,000 agents in a week. I don't write code anymore, and I
 categories: Personal, Development, English
 ---
 
-*[Versión en español](/cuando-ya-no-escribes-codigo)*
-
 This week I asked Claude for some numbers about my last few days of work. The result: **more than 2,000 agents launched, tens of thousands of euros spent on tokens and dozens of PRs**. In a single week.
 
 My first thought was "wow". The second one: how did we get here? And, more importantly: does it make sense?
