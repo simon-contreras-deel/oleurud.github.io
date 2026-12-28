@@ -53,18 +53,6 @@
     <!-- Icons -->
     <link rel="shortcut icon" href="{{ "/favicon.ico" | relative_url }}">
 
-    {% if site.google_analytics %}
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', '{{ site.google_analytics }}');
-    </script>
-
-    {% endif %}
     {% if site.umami.website_id %}
     <!-- Umami -->
     <script defer src="{{ site.umami.src }}" data-website-id="{{ site.umami.website_id }}" data-domains="{{ site.umami.domains }}"></script>
