@@ -65,4 +65,8 @@
     </script>
 
     {% endif %}
+    {% if site.umami.website_id %}
+    <!-- Umami -->
+    <script defer src="{{ site.umami.src }}" data-website-id="{{ site.umami.website_id }}" data-domains="{{ site.umami.domains }}"></script>
+    {% endif %}
 </head>
