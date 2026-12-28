@@ -13,7 +13,7 @@ google_analytics: UA-11170665-8
 
 # Umami analytics (sin website_id no se carga nada)
 umami:
-  website_id:
+  website_id: 2435f3aa-3e18-4150-9aff-fc6d0c3f1b7d
   src: https://cloud.umami.is/script.js
   domains: simonmartin.eu
 
